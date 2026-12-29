@@ -79,7 +79,7 @@ export default function Home() {
     <main className="min-h-screen overflow-hidden bg-[#fffaf6] text-[#402b2b]">
       <audio ref={audioRef} loop preload="auto">
         <source
-          src="/music/Nadhif Basalamah - bergema sampai selamanya (Stripped Version - Official Audio) - (192 Kbps).mp3"
+          src="/music/Budi.mp3"
           type="audio/mpeg"
         />
       </audio>
